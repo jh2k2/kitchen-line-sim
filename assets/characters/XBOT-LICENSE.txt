@@ -1,0 +1,4 @@
+Xbot.glb is the "X Bot" character from Adobe Mixamo (https://www.mixamo.com), taken from the
+three.js examples (https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf).
+Mixamo characters and animations may be used royalty free in personal and commercial projects
+under Adobe's terms; they are not CC0 and may not be redistributed as standalone assets.

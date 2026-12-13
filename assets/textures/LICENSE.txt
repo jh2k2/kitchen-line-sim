@@ -1,0 +1,3 @@
+Textures in this folder are from Poly Haven (https://polyhaven.com), licensed CC0 1.0:
+- Terracotta Floor Tiles
+- Long White Tiles
